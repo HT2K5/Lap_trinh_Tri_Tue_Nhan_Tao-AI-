@@ -1,0 +1,17 @@
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\bin\Debug\net8.0-windows\TRITUENHANTAO.exe
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\bin\Debug\net8.0-windows\TRITUENHANTAO.deps.json
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\bin\Debug\net8.0-windows\TRITUENHANTAO.runtimeconfig.json
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\bin\Debug\net8.0-windows\TRITUENHANTAO.dll
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\bin\Debug\net8.0-windows\TRITUENHANTAO.pdb
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\TRITUENHANTAO.csproj.GenerateResource.cache
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\TRITUENHANTAO.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\TRITUENHANTAO.AssemblyInfoInputs.cache
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\TRITUENHANTAO.AssemblyInfo.cs
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\TRITUENHANTAO.csproj.CoreCompileInputs.cache
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\TRITUENHANTAO.dll
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\refint\TRITUENHANTAO.dll
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\TRITUENHANTAO.pdb
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\TRITUENHANTAO.genruntimeconfig.cache
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\ref\TRITUENHANTAO.dll
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\TRITUENHANTAO.NGUOIANTHIT.Form1.resources
+C:\Users\Admin\source\repos\TRITUENHANTAO\TRITUENHANTAO\obj\Debug\net8.0-windows\TRITUENHANTAO.BAI_8_Puzzle.Form1.resources

@@ -1,0 +1,205 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\nguoianthit\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\nguoianthit\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\nguoianthit\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\nguoianthit\\state.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\nguoianthit\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\nguoianthit\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\nguoianthit\\missionariescannibalsproblem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\nguoianthit\\missionariescannibalsproblem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\nguoianthit\\search.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\nguoianthit\\search.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\bai_8_puzzle\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\bai_8_puzzle\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\bai_8_puzzle\\search.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\bai_8_puzzle\\search.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\bai_8_puzzle\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\bai_8_puzzle\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\bai_8_puzzle\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\bai_8_puzzle\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|c:\\users\\admin\\source\\repos\\trituenhantao\\trituenhantao\\nguoianthit\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E11BC9FF-2C3E-4FE5-9EF2-74546A3EEF82}|TRITUENHANTAO\\TRITUENHANTAO.csproj|solutionrelative:trituenhantao\\nguoianthit\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\BAI_8_Puzzle\\Form1.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\BAI_8_Puzzle\\Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\BAI_8_Puzzle\\Form1.cs",
+              "RelativeToolTip": "TRITUENHANTAO\\BAI_8_Puzzle\\Form1.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAWwE4AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:37:05.112Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\BAI_8_Puzzle\\Form1.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\BAI_8_Puzzle\\Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\BAI_8_Puzzle\\Form1.cs [Design]",
+              "RelativeToolTip": "TRITUENHANTAO\\BAI_8_Puzzle\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:28:37.911Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Search.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\Search.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\NGUOIANTHIT\\Search.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\Search.cs",
+              "RelativeToolTip": "TRITUENHANTAO\\NGUOIANTHIT\\Search.cs",
+              "ViewState": "AgIAAEcAAAAAAAAAAAAYwHUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:22:20.377Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\Form1.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\NGUOIANTHIT\\Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\Form1.cs [Design]",
+              "RelativeToolTip": "TRITUENHANTAO\\NGUOIANTHIT\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T01:47:55.491Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\Form1.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\NGUOIANTHIT\\Form1.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\Form1.cs",
+              "RelativeToolTip": "TRITUENHANTAO\\NGUOIANTHIT\\Form1.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAQwBcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T01:48:48.989Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\Program.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\Program.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\Program.cs",
+              "RelativeToolTip": "TRITUENHANTAO\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T01:45:58.93Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\NGUOIANTHIT\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\Form1.Designer.cs",
+              "RelativeToolTip": "TRITUENHANTAO\\NGUOIANTHIT\\Form1.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:03:52.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MissionariesCannibalsProblem.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\MissionariesCannibalsProblem.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\NGUOIANTHIT\\MissionariesCannibalsProblem.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\MissionariesCannibalsProblem.cs",
+              "RelativeToolTip": "TRITUENHANTAO\\NGUOIANTHIT\\MissionariesCannibalsProblem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:30:33.313Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "State.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\State.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\NGUOIANTHIT\\State.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\NGUOIANTHIT\\State.cs",
+              "RelativeToolTip": "TRITUENHANTAO\\NGUOIANTHIT\\State.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAuwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:24:34.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\BAI_8_Puzzle\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\BAI_8_Puzzle\\Form1.Designer.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\BAI_8_Puzzle\\Form1.Designer.cs",
+              "RelativeToolTip": "TRITUENHANTAO\\BAI_8_Puzzle\\Form1.Designer.cs",
+              "ViewState": "AgIAAIsAAAAAAAAAAAAWwJsAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:44:17.333Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Search.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\BAI_8_Puzzle\\Search.cs",
+              "RelativeDocumentMoniker": "TRITUENHANTAO\\BAI_8_Puzzle\\Search.cs",
+              "ToolTip": "C:\\Users\\Admin\\source\\repos\\TRITUENHANTAO\\TRITUENHANTAO\\BAI_8_Puzzle\\Search.cs",
+              "RelativeToolTip": "TRITUENHANTAO\\BAI_8_Puzzle\\Search.cs",
+              "ViewState": "AgIAAFEAAAAAAAAAAAAgwIAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T02:51:15.773Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
