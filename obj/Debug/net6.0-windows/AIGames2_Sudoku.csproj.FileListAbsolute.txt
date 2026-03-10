@@ -1,0 +1,16 @@
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\bin\Debug\net6.0-windows\AIGames2_Sudoku.exe
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\bin\Debug\net6.0-windows\AIGames2_Sudoku.deps.json
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\bin\Debug\net6.0-windows\AIGames2_Sudoku.runtimeconfig.json
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\bin\Debug\net6.0-windows\AIGames2_Sudoku.dll
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\bin\Debug\net6.0-windows\AIGames2_Sudoku.pdb
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\AIGames2_Sudoku.SudokuForm.resources
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\AIGames2_Sudoku.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\AIGames2_Sudoku.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\AIGames2_Sudoku.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\AIGames2_Sudoku.AssemblyInfo.cs
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\AIGames2_Sudoku.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\AIGames2_Sudoku.dll
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\refint\AIGames2_Sudoku.dll
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\AIGames2_Sudoku.pdb
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\AIGames2_Sudoku.genruntimeconfig.cache
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames2_Sudoku\obj\Debug\net6.0-windows\ref\AIGames2_Sudoku.dll
