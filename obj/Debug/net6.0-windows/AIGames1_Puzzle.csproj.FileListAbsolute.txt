@@ -1,0 +1,16 @@
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\bin\Debug\net6.0-windows\AIGames1_Puzzle.exe
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\bin\Debug\net6.0-windows\AIGames1_Puzzle.deps.json
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\bin\Debug\net6.0-windows\AIGames1_Puzzle.runtimeconfig.json
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\bin\Debug\net6.0-windows\AIGames1_Puzzle.dll
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\bin\Debug\net6.0-windows\AIGames1_Puzzle.pdb
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\AIGames1_Puzzle.PuzzleForm.resources
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\AIGames1_Puzzle.csproj.GenerateResource.cache
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\AIGames1_Puzzle.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\AIGames1_Puzzle.AssemblyInfoInputs.cache
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\AIGames1_Puzzle.AssemblyInfo.cs
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\AIGames1_Puzzle.csproj.CoreCompileInputs.cache
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\AIGames1_Puzzle.dll
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\refint\AIGames1_Puzzle.dll
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\AIGames1_Puzzle.pdb
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\AIGames1_Puzzle.genruntimeconfig.cache
+C:\Users\Admin\Downloads\AIGames_Complete (1)\AIGames1_Puzzle\obj\Debug\net6.0-windows\ref\AIGames1_Puzzle.dll
